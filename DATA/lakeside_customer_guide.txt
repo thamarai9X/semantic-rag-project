@@ -1,0 +1,33 @@
+Lakeside Bike Rentals - Customer Guide
+(This is a made-up company used for learning RAG.)
+
+About us
+Lakeside Bike Rentals is a small bicycle rental shop founded in 2019 by Meera Iyer. The shop is next to the north gate of Green Lake Park.
+
+Opening hours
+We are open every day from 6:00 AM to 8:00 PM. On public holidays we close early at 5:00 PM. The shop is closed on the first Monday of every month for bike servicing.
+
+Bike types and prices
+City bike: 50 rupees per hour or 300 rupees per day.
+Mountain bike: 80 rupees per hour or 500 rupees per day.
+Electric bike: 150 rupees per hour or 900 rupees per day.
+Kids bike: 30 rupees per hour.
+Helmets and locks are free with every rental. A child seat costs 40 rupees per day.
+
+How to rent
+Show one photo ID at the counter. Pay a refundable security deposit of 1,000 rupees, or 2,000 rupees for an electric bike. The deposit is returned in full when the bike comes back undamaged.
+
+Late returns
+Bikes must be returned before closing time. A late fee of 100 rupees is charged for every 30 minutes after the agreed return time. If a bike is more than 3 hours late and we cannot reach the rider, we may report it as missing.
+
+Damage and repairs
+Small problems such as a flat tyre are fixed free of charge. Damage caused by careless riding is charged at the actual repair cost and taken from the deposit. A lost lock key costs 250 rupees.
+
+Cancellations
+Advance bookings can be cancelled for free up to 24 hours before the start time. Later cancellations are charged 50 percent of the booking amount.
+
+Safety rules
+Riders under 12 years old must be with an adult. Electric bikes are only for riders aged 18 and above. Do not ride on the walking-only path around the lake between 6:00 AM and 9:00 AM.
+
+Contact
+Email: hello@lakeside-bikes.example

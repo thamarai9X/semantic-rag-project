@@ -1,0 +1,26 @@
+Lakeside Bike Rentals - Staff Handbook
+(This is a made-up company used for learning RAG.)
+
+Shifts
+There are two shifts. The morning shift runs from 6:00 AM to 1:00 PM and the evening shift runs from 1:00 PM to 8:00 PM. Staff may swap shifts with each other if the manager approves at least two days in advance.
+
+Leave
+Every full-time staff member gets 18 days of paid leave per year and 6 sick days. Unused paid leave can be carried forward to the next year, up to a maximum of 5 days. Leave requests are made by filling in the leave form kept at the counter.
+
+Training
+Every new staff member completes a 3-day training before working alone. The training covers bike safety checks, handling customers, and using the booking app.
+
+Bike safety checks
+Before each rental, check the brakes, tyre pressure, chain and lights. Write the result in the daily checklist book. A bike that fails any check must get a red tag and must not be rented out until it is repaired.
+
+Handling deposits
+Count the deposit in front of the customer and write a receipt. Deposits are kept in the locked drawer, and the drawer key stays with the shift lead. At the end of each shift, the shift lead matches the cash with the receipts.
+
+Uniform
+Staff wear the green Lakeside T-shirt and closed shoes. Name badges must be visible at all times.
+
+Emergencies
+The first aid kit is kept behind the counter. In any accident, help the rider first, then call the store manager, Ravi Kumar. Every accident must be written in the incident book on the same day.
+
+Monthly servicing day
+On the first Monday of every month the shop is closed to customers. All staff come in for a full servicing day: cleaning, oiling chains, replacing worn brake pads and charging every electric bike battery.
